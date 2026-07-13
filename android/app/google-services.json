@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "737819594917",
+    "project_id": "student-login-app-eccea",
+    "storage_bucket": "student-login-app-eccea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:737819594917:android:950f079da06798ed1d3d4c",
+        "android_client_info": {
+          "package_name": "com.example.login_cred"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABWz0G15fHYs_Q18sLxfF6BHEDrXXgNDc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
